@@ -4,201 +4,47 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="theme-color" content="#050A18" />
-  <title>Project Details — Aakash Tomar</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" as="style">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <title>Aakash Tomar | Engineering projects</title>
+  <meta name="description" content="Digital Assets Analytics Pipeline · Faster Diffusion · ML Portfolio Optimization">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aakash Tomar | Engineering projects">
+  <meta property="og:description" content="Digital Assets Analytics Pipeline · Faster Diffusion · ML Portfolio Optimization">
+  <meta property="og:url" content="https://aakashkto.github.io/project-detail.html">
+  <meta property="og:image" content="https://aakashkto.github.io/assets/img/4.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aakash Tomar | Engineering projects">
+  <meta name="twitter:description" content="Digital Assets Analytics Pipeline · Faster Diffusion · ML Portfolio Optimization">
+  <meta name="twitter:image" content="https://aakashkto.github.io/assets/img/4.webp">
+
+
+  <!-- end metadata -->
   <link rel="stylesheet" href="assets/css/main.css" />
-  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
-  <style>
-    /* Detail Page Specifc Styles */
-    .pd-container {
-      max-width: 800px;
-      margin: 0 auto;
-      background: rgba(10, 15, 30, 0.6);
-      border: 1px solid rgba(245, 245, 245, 0.08);
-      border-radius: 24px;
-      padding: 3rem;
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      box-shadow: 0 24px 80px rgba(0,0,0,0.5);
-    }
-    
-    @media (max-width: 760px) {
-      .pd-container {
-        padding: 1.5rem;
-        border-radius: 16px;
-      }
-    }
+  <link rel="icon" type="image/svg+xml" href="assets/img/mark.svg" />
 
-    /* Fly-in Animation */
-    .fly-in {
-      opacity: 0;
-      transform: translateY(40px) scale(0.98);
-      animation: flyInAnim 0.8s cubic-bezier(0.2, 1, 0.2, 1) forwards;
-      animation-delay: 0.2s; /* Give boot screen time */
-    }
-
-    @keyframes flyInAnim {
-      to {
-        opacity: 1;
-        transform: translateY(0) scale(1);
-      }
-    }
-    
-    #pdImage {
-      width: 100%;
-      height: auto;
-      max-height: 480px;
-      object-fit: cover;
-      border-radius: 12px;
-      margin-bottom: 2.5rem;
-      border: 1px solid rgba(245, 245, 245, 0.05);
-      box-shadow: 0 10px 40px rgba(0,0,0,0.2);
-    }
-
-    .pd-content {
-      display: flex;
-      flex-direction: column;
-      gap: 2.5rem;
-    }
-    
-    .pd-section-title {
-      font-size: 1.5rem;
-      font-weight: 700;
-      color: #fff;
-      margin-top: 0;
-      margin-bottom: 1.5rem;
-      position: relative;
-      padding-bottom: 0.75rem;
-      letter-spacing: -0.01em;
-    }
-    .pd-section-title::after {
-      content: '';
-      position: absolute;
-      left: 0;
-      bottom: 0;
-      width: 50px;
-      height: 3px;
-      background: var(--blue);
-      border-radius: 2px;
-    }
-
-    #pdDesc {
-      font-size: 1.2rem;
-      line-height: 1.9;
-      color: rgba(245, 245, 245, 0.9);
-    }
-    
-    .pd-skills-header {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      margin-bottom: 1.2rem;
-    }
-    
-    .pd-skills-header h3 {
-      font-size: 1.5rem;
-      font-weight: 700;
-      color: #fff;
-      margin: 0;
-      letter-spacing: -0.01em;
-    }
-    
-    .pd-skills-header::after {
-      content: '';
-      flex: 1;
-      height: 1px;
-      background: rgba(245, 245, 245, 0.1);
-    }
-
-    .pd-skills-card {
-      display: flex;
-      flex-direction: column;
-      gap: 2rem;
-    }
-    
-    @media (min-width: 760px) {
-      .pd-skills-card {
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-      }
-    }
-
-    .pd-skills-card .proj-pill {
-      font-size: 0.95rem;
-      padding: 8px 16px;
-      background: rgba(245, 245, 245, 0.05);
-      border-color: rgba(245, 245, 245, 0.15);
-      border-radius: 30px;
-      transition: background 0.2s, border-color 0.2s;
-    }
-    
-    .pd-skills-card .proj-pill:hover {
-      background: rgba(245, 245, 245, 0.1);
-      border-color: rgba(245, 245, 245, 0.3);
-    }
-
-    .pd-cta-wrapper {
-      flex-shrink: 0;
-    }
-    
-    .pd-cta-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      padding: 14px 28px;
-      background: rgba(42, 245, 255, 0.05);
-      color: var(--blue);
-      font-weight: 600;
-      font-size: 1.05rem;
-      border: 1px solid rgba(42, 245, 255, 0.2);
-      border-radius: 12px;
-      text-decoration: none;
-      transition: all 0.3s ease;
-      box-shadow: 0 0 0 rgba(42, 245, 255, 0);
-    }
-    
-    .pd-cta-btn:hover {
-      background: rgba(42, 245, 255, 0.15);
-      border-color: rgba(42, 245, 255, 0.5);
-      color: #fff;
-      transform: translateY(-2px);
-      box-shadow: 0 8px 24px rgba(42, 245, 255, 0.25);
-    }
-  </style>
 </head>
 
 <body>
-  <!-- Startup Reveal -->
-  <div class="startup-overlay" id="startupOverlay" aria-hidden="true">
-    <canvas id="startupCanvas"></canvas>
-    <div class="startup__brand">AAKASH</div>
-  </div>
-
-  <!-- Living Aurora Background -->
-  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"dark"}catch{}</script>
+  <a class="skip" href="#main">Skip to content</a>
   <div class="grain-overlay" aria-hidden="true"></div>
 
   <!-- Top Bar -->
   <header class="top-strip" id="topStrip">
-    <a class="brand" href="index.html" aria-label="Go to home">
+    <span id="progress" aria-hidden="true"></span>
+    <a class="brand" href="index.html" aria-label="Aakash home">
       <span class="brand__dot" aria-hidden="true"></span>
       <span class="brand__name">Aakash</span>
     </a>
 
     <nav class="top-nav" id="topNav" aria-label="Primary navigation">
       <a class="top-nav__item" href="projects.html">
-        <span class="material-symbols-outlined nav-icon" style="font-size: 18px; margin-right: 6px; vertical-align: middle;">arrow_back</span>
+
         <span class="top-nav__text" style="vertical-align: middle;">Back to Projects</span>
       </a>
     </nav>
 
     <div class="top-strip__actions">
+      <button class="utility" id="theme">Light</button>
       <a class="btn btn--ghost btn--resume" href="resume/resume.pdf" target="_blank" rel="noopener">
         Resume PDF
       </a>
@@ -210,51 +56,81 @@
 
   <div class="nav-scrim" id="navScrim" aria-hidden="true"></div>
 
-  <main>
-    <section class="section" data-section id="projectDetailSection" style="display: none;">
-      <div class="container pd-container fly-in">
-        <header class="section__head text-center" style="margin-bottom: 2rem;">
-          <h2 class="section__title" id="pdTitle">Loading...</h2>
-          <span class="proj-card__badge" id="pdBadge" style="margin-top: 15px; display: inline-block;"></span>
-        </header>
-        
-        <img id="pdImage" src="" alt="Project Hero" loading="lazy" />
-        
-        <div class="pd-content">
-          <!-- Overview -->
-          <div class="pd-overview">
-            <h3 class="pd-section-title">Project Overview</h3>
-            <div id="pdDesc"></div>
-          </div>
-          
-          <!-- Tech Stack & Links -->
-          <div class="pd-tech-stack">
-            <div class="pd-skills-header">
-              <h3>Tech Stack</h3>
-            </div>
-            <div class="pd-skills-card">
-              <div class="proj-card__pills" id="pdSkillsList" style="flex: 1; gap: 10px;"></div>
-              
-              <div class="pd-cta-wrapper">
-                <a id="pdGithubLink" href="#" class="pd-cta-btn" target="_blank" rel="noopener">
-                  <svg style="width:24px;height:24px" viewBox="0 0 24 24" fill="currentColor">
-                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
-                  </svg>
-                  Source Code
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
+  <main id="main"><section class="section" id="projectDetailSection"><div class="container">
+<h1>Project unavailable</h1><a href="projects.html">Browse all projects</a></div></section>
+<template id="case-4">
+  <div class="container case">
+    <a class="" href="projects.html">← All projects</a>
+    <h1>Digital Assets Analytics Pipeline</h1>
+    <small>Data engineering</small>
+    <ul class="tags"><li>Kafka</li><li>Avro</li><li>PySpark</li><li>TimescaleDB</li><li>dbt</li><li>Power BI</li></ul>
+    <h2>Problem</h2><p>Turn a stream of individual trades into prices and volume that analysts can query.</p>
+    <h2>My contribution</h2><p>I built a Kafka and PySpark pipeline, handled late events with watermarks and modeled the results in dbt.</p>
+    <ol class="flow" aria-label="System architecture"><li>Kraken WebSocket</li><li>Kafka + Avro</li><li>PySpark windows</li><li>TimescaleDB</li><li>dbt models</li><li>Power BI</li></ol>
+    <h2>Outcome</h2><p>A live Power BI dashboard queries one-minute open, high, low, close and volume data through DirectQuery.</p>
+    <a class="btn" href="https://github.com/AII-projects/DigitalAssetsAnalyticsPipeline">View source on GitHub ↗</a>
+    <img class="art" src="assets/img/4.webp" loading="lazy" alt="">
+  </div></template>
+<template id="case-1">
+  <div class="container case">
+    <a class="" href="projects.html">← All projects</a>
+    <h1>Faster Diffusion</h1>
+    <small>Machine learning</small>
+    <ul class="tags"><li>PyTorch</li><li>DDIM</li><li>DPM-Solver</li></ul>
+    <h2>Problem</h2><p>Diffusion samplers repeatedly compute similar encoder features.</p>
+    <h2>My contribution</h2><p>I cached encoder features and compared three samplers, checking image quality with FID and CLIP.</p>
+
+    <h2>Outcome</h2><p>Inference ran 41% faster with DPM-Solver, 27% faster with DDIM and 22% faster with DPM-Solver++. Quality scores stayed within baseline variance.</p>
+    <a class="btn" href="https://github.com/AakashKTo/GenAIProject">View source on GitHub ↗</a>
+    <img class="art" src="assets/img/1.webp" loading="lazy" alt="">
+  </div></template>
+<template id="case-6">
+  <div class="container case">
+    <a class="" href="projects.html">← All projects</a>
+    <h1>ML Portfolio Optimization</h1>
+    <small>Data science · Completed</small>
+    <ul class="tags"><li>Python</li><li>XGBoost</li><li>Black-Litterman</li><li>Streamlit</li></ul>
+    <h2>Problem</h2><p>Can return forecasts inform portfolio allocation without using future information?</p>
+    <h2>My contribution</h2><p>For my master’s capstone, I trained XGBoost and other models to forecast stock returns. I compared mean-variance and Black-Litterman portfolios using walk-forward backtests.</p>
+    <ol class="flow" aria-label="System architecture"><li>Return forecasts</li><li>Portfolio optimization</li><li>Walk-forward backtest</li><li>Streamlit</li></ol>
+    <h2>Outcome</h2><p>I built a Streamlit dashboard to compare portfolio allocations, historical returns and risk across strategies.</p>
+    <a class="btn" href="https://github.com/AakashKTo/Portfolio-Optimization">View source on GitHub ↗</a>
+
+  </div></template>
+<template id="case-3">
+  <div class="container case">
+    <a class="" href="projects.html">← All projects</a>
+    <h1>Slack Python Q&amp;A Bot</h1>
+    <small>Python development</small>
+    <ul class="tags"><li>Slack API</li><li>Python</li><li>NLP</li></ul>
+    <h2>Problem</h2><p>Repeated Python questions interrupt support teams in Slack.</p>
+    <h2>Approach</h2><p>The bot receives channel messages and direct messages through webhooks, then searches a knowledge base.</p>
+
+    <h2>Outcome</h2><p>Users receive a response inside Slack without switching tools.</p>
+    <a class="btn" href="https://github.com/AII-projects/slackbot">View source on GitHub ↗</a>
+    <img class="art" src="assets/img/3.webp" loading="lazy" alt="">
+  </div></template>
+<template id="case-2">
+  <div class="container case">
+    <a class="" href="projects.html">← All projects</a>
+    <h1>Text Sentiment Analysis</h1>
+    <small>Natural language processing</small>
+    <ul class="tags"><li>ALBERT</li><li>Transformers</li><li>Hugging Face</li></ul>
+    <h2>Problem</h2><p>Short posts contain slang, emoji and irregular grammar.</p>
+    <h2>Approach</h2><p>The pipeline preprocesses noisy Twitter text and fine-tunes ALBERT for three-way classification.</p>
+
+    <h2>Outcome</h2><p>The classifier assigns one of three sentiment labels to each post.</p>
+    <a class="btn" href="https://github.com/AakashKTo/TextSentimentAnalysis">View source on GitHub ↗</a>
+    <img class="art" src="assets/img/2.webp" loading="lazy" alt="">
+  </div></template></main>
 
   <footer class="footer">
     <div class="container footer__grid">
       <div class="mono muted">© <span id="year"></span> Aakash Tomar</div>
     </div>
+  <a href="#main">Back to top ↑</a> <button class="utility" id="launcher" aria-haspopup="dialog">Shortcuts</button>
   </footer>
+  <dialog id="commands" aria-label="Navigation shortcuts"><button class="utility">Close</button><a class="" href="index.html">Home</a><a class="" href="projects.html">Projects</a><a class="" href="index.html#experience">Experience</a><a class="" href="index.html#notes">Engineering notes</a><a class="" href="resume/resume.pdf">Resume</a><a class="" href="mailto:aktomar@asu.edu">Email</a></dialog>
 
   <script src="assets/js/main.js" defer></script>
 </body>

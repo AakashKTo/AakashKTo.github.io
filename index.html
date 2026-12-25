@@ -4,72 +4,49 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <meta name="theme-color" content="#050A18" />
-  <title>Aakash Tomar</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" as="style">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <title>Aakash Tomar | Python Software Engineer · AI/ML · Data Engineering</title>
+  <meta name="description" content="I build Python services, machine learning models and data pipelines. At Oodles, I cut database load by 30% with Redis caching and SQL tuning.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Aakash Tomar | Python Software Engineer · AI/ML · Data Engineering">
+  <meta property="og:description" content="I build Python services, machine learning models and data pipelines. At Oodles, I cut database load by 30% with Redis caching and SQL tuning.">
+  <meta property="og:url" content="https://aakashkto.github.io/">
+  <meta property="og:image" content="https://aakashkto.github.io/assets/img/4.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aakash Tomar | Python Software Engineer · AI/ML · Data Engineering">
+  <meta name="twitter:description" content="I build Python services, machine learning models and data pipelines. At Oodles, I cut database load by 30% with Redis caching and SQL tuning.">
+  <meta name="twitter:image" content="https://aakashkto.github.io/assets/img/4.webp">
+  <link rel="canonical" href="https://aakashkto.github.io/">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Aakash Tomar","url":"https://aakashkto.github.io/","sameAs":["https://github.com/AakashKTo","https://www.linkedin.com/in/aakashkt/"],"knowsAbout":["Python","Django","SQL","PyTorch","Kafka","PySpark"]}</script>
+  <!-- end metadata -->
   <link rel="stylesheet" href="assets/css/main.css" />
-  <link rel="icon" type="image/png" href="assets/img/favicon.png" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/mark.svg" />
 </head>
 
 <body>
-  <!-- Startup Reveal -->
-  <div class="startup-overlay" id="startupOverlay" aria-hidden="true">
-    <canvas id="startupCanvas"></canvas>
-    <div class="startup__brand">AAKASH</div>
-  </div>
-
-  <!-- Living Aurora Background -->
-  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem("theme")||"dark"}catch{}</script>
+  <a class="skip" href="#main">Skip to content</a>
   <div class="grain-overlay" aria-hidden="true"></div>
 
   <!-- Top Bar -->
   <header class="top-strip" id="topStrip">
-    <a class="brand" href="#home" aria-label="Go to home">
+    <span id="progress" aria-hidden="true"></span>
+    <a class="brand" href="#home" aria-label="Aakash home">
       <span class="brand__dot" aria-hidden="true"></span>
       <span class="brand__name">Aakash</span>
     </a>
 
     <nav class="top-nav" id="topNav" aria-label="Primary navigation">
-      <a class="top-nav__item is-active" href="#home" data-nav="home">
-        <span class="top-nav__dot" aria-hidden="true"></span>
-        <span class="top-nav__text">Home</span>
-      </a>
-      <a class="top-nav__item" href="#impact" data-nav="impact">
-        <span class="top-nav__dot" aria-hidden="true"></span>
-        <span class="top-nav__text">Impact</span>
-      </a>
-      <a class="top-nav__item" href="#techstack" data-nav="techstack">
-        <span class="top-nav__dot" aria-hidden="true"></span>
-        <span class="top-nav__text">Tech Stack</span>
-      </a>
-      <a class="top-nav__item" href="#education" data-nav="education">
-        <span class="top-nav__dot" aria-hidden="true"></span>
-        <span class="top-nav__text">Education</span>
-      </a>
-      <a class="top-nav__item" href="#experience" data-nav="experience">
-        <span class="top-nav__dot" aria-hidden="true"></span>
-        <span class="top-nav__text">Experience</span>
-      </a>
-      <a class="top-nav__item" href="#projects" data-nav="projects">
-        <span class="top-nav__dot" aria-hidden="true"></span>
-        <span class="top-nav__text">Projects</span>
-      </a>
-      <a class="top-nav__item" href="#contact" data-nav="contact">
-        <span class="top-nav__dot" aria-hidden="true"></span>
-        <span class="top-nav__text">Contact</span>
-      </a>
-
-      <!-- Mobile-only -->
-      <a class="top-nav__item top-nav__item--external" href="resume/resume.pdf" target="_blank" rel="noopener">
-        <span class="top-nav__dot" aria-hidden="true"></span>
-        <span class="top-nav__text">Resume PDF</span>
-      </a>
-    </nav>
+<a class="top-nav__item" href="#home" data-nav="home">Home</a>
+<a class="top-nav__item" href="#impact" data-nav="impact">Impact</a>
+<a class="top-nav__item" href="#projects" data-nav="projects">Projects</a>
+<a class="top-nav__item" href="#experience" data-nav="experience">Experience</a>
+<a class="top-nav__item" href="#techstack" data-nav="techstack">Skills</a>
+<a class="top-nav__item" href="#education" data-nav="education">Education</a>
+<a class="top-nav__item" href="#contact" data-nav="contact">Contact</a>
+</nav>
 
     <div class="top-strip__actions">
+      <button class="utility" id="theme">Light</button>
       <a class="btn btn--ghost btn--resume" href="resume/resume.pdf" target="_blank" rel="noopener">
         Resume PDF
       </a>
@@ -89,301 +66,56 @@
 
   <div class="nav-scrim" id="navScrim" aria-hidden="true"></div>
 
-  <main>
-    <!-- HERO -->
-    <section id="home" class="section hero" data-section>
+  <main id="main"><section id="home" class="section hero" data-section>
+<div class="container hero__inner">
+<h1 class="hero__name">Aakash <span class="accent accent--blue">Tomar</span></h1>
+<p class="role"><span>Python Software Engineer</span> <span>AI/ML</span> <span>Data Engineering</span></p>
+<p class="hero__tagline">I build Python services, machine learning models and data pipelines. At Oodles, I cut database load by 30% with Redis caching and SQL tuning.</p>
+<ul class="tags"><li>Python</li><li>Django</li><li>SQL</li><li>PyTorch</li><li>Kafka</li><li>PySpark</li></ul>
+<div class="hero__cta"><a class="btn" href="resume/resume.pdf">Resume</a><a class="btn" href="#projects">Projects</a><a class="btn" href="https://github.com/AakashKTo">GitHub</a><a class="btn" href="https://www.linkedin.com/in/aakashkt/">LinkedIn</a><a class="btn" href="mailto:aktomar@asu.edu">Email</a></div></div></section>
+<section class="container stats" id="impact" data-section aria-label="Impact"><div><strong>30%</strong>less database load at Oodles</div><div><strong>41%</strong>faster DPM-Solver inference</div><div><strong>20%</strong>faster team delivery at Oodles</div></section>
+<section class="section" data-section id="projects"><div class="container"><h2 class="section__title">Featured projects</h2><div class="work-grid"><article class="work-card">
+  <small>Data engineering</small>
+  <h3><a class="" href="project-detail.html?id=4">Digital Assets Analytics Pipeline</a></h3>
+  <p>A live Power BI dashboard queries one-minute open, high, low, close and volume data through DirectQuery.</p>
+  <ul class="tags"><li>Kafka</li><li>Avro</li><li>PySpark</li><li>TimescaleDB</li><li>dbt</li><li>Power BI</li></ul>
+  <div class="actions"><a aria-label="Case study for Digital Assets Analytics Pipeline" class="" href="project-detail.html?id=4">Case study →</a><a class="" href="https://github.com/AII-projects/DigitalAssetsAnalyticsPipeline">GitHub ↗</a></div>
+</article>
+<article class="work-card">
+  <small>Machine learning</small>
+  <h3><a class="" href="project-detail.html?id=1">Faster Diffusion</a></h3>
+  <p>Inference ran 41% faster with DPM-Solver, 27% faster with DDIM and 22% faster with DPM-Solver++. Quality scores stayed within baseline variance.</p>
+  <ul class="tags"><li>PyTorch</li><li>DDIM</li><li>DPM-Solver</li></ul>
+  <div class="actions"><a aria-label="Case study for Faster Diffusion" class="" href="project-detail.html?id=1">Case study →</a><a class="" href="https://github.com/AakashKTo/GenAIProject">GitHub ↗</a></div>
+</article>
+<article class="work-card">
+  <small>Data science · Completed</small>
+  <h3><a class="" href="project-detail.html?id=6">ML Portfolio Optimization</a></h3>
+  <p>I built a Streamlit dashboard to compare portfolio allocations, historical returns and risk across strategies.</p>
+  <ul class="tags"><li>Python</li><li>XGBoost</li><li>Black-Litterman</li><li>Streamlit</li></ul>
+  <div class="actions"><a aria-label="Case study for ML Portfolio Optimization" class="" href="project-detail.html?id=6">Case study →</a><a class="" href="https://github.com/AakashKTo/Portfolio-Optimization">GitHub ↗</a></div>
+</article></div><a class="btn" href="projects.html">All projects →</a></div></section>
+<section class="section" data-section id="experience"><div class="container"><h2 class="section__title">Experience</h2><article class="job"><small>Oct 2026 – Present</small>
+<h3>AI Engineer · Integrated Travel</h3><p>I designed a transport comparison engine for Canadian travelers.</p>
 
-
-      <div class="container hero__inner">
-        <h1 class="hero__name reveal-up" style="transition-delay: 0ms;">Aakash <span class="accent accent--blue">Tomar</span></h1>
-
-        <p class="hero__tagline reveal-up" style="transition-delay: 100ms;">
-          Building reliable <span class="accent accent--coral">data systems</span> and
-          <span class="accent accent--blue">GenAI pipelines</span> — performance, observability, clean automation.
-        </p>
-
-        <div class="hero__cta reveal-up" style="transition-delay: 200ms;">
-          <button class="btn btn--primary" type="button" data-scrollto="#impact">Enter studio ↳</button>
-          <button class="btn btn--ghost" type="button" data-scrollto="#projects">Projects</button>
-        </div>
-      </div>
-    </section>
-
-    <!-- IMPACT -->
-    <section id="impact" class="section" data-section>
-      <div class="container">
-        <header class="section__head reveal-up">
-          <h2 class="section__title"><span class="material-symbols-outlined section-icon section-icon--yellow">trending_up</span> Impact</h2>
-          <p class="section__sub">Measured outcomes.</p>
-        </header>
-
-        <div class="impact-ledger">
-          <article class="stamp cut reveal-up" data-accent="coral" style="transition-delay: 0ms;">
-            <div class="stamp__top">
-              <span class="stamp__label mono">DB LOAD</span>
-              <span class="stamp__sig mono">OPT</span>
-            </div>
-            <div class="stamp__value">−30%</div>
-            <p class="stamp__desc">Reduced database load via query + schema optimization.</p>
-          </article>
-
-          <article class="stamp cut reveal-up" data-accent="blue" style="transition-delay: 100ms;">
-            <div class="stamp__top">
-              <span class="stamp__label mono">REALTIME</span>
-              <span class="stamp__sig mono">WS</span>
-            </div>
-            <div class="stamp__value">+25%</div>
-            <p class="stamp__desc">WebSockets features increased engagement &amp; usage.</p>
-          </article>
-
-          <article class="stamp cut reveal-up" data-accent="green" style="transition-delay: 100ms;">
-            <div class="stamp__top">
-              <span class="stamp__label mono">DELIVERY</span>
-              <span class="stamp__sig mono">MQ</span>
-            </div>
-            <div class="stamp__value">100%</div>
-            <p class="stamp__desc">CRON + RabbitMQ pipelines with near‑perfect delivery.</p>
-          </article>
-
-          <article class="stamp cut reveal-up" data-accent="coral" style="transition-delay: 200ms;">
-            <div class="stamp__top">
-              <span class="stamp__label mono">LEADERSHIP</span>
-              <span class="stamp__sig mono">TEAM</span>
-            </div>
-            <div class="stamp__value">+20%</div>
-            <p class="stamp__desc">Mentored 2 devs; improved delivery velocity.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- TECH STACK -->
-    <section id="techstack" class="section" data-section>
-      <div class="container">
-        <header class="section__head reveal-up">
-          <h2 class="section__title"><span class="material-symbols-outlined section-icon section-icon--green">code</span> Tech Stack</h2>
-          <p class="section__sub">Hover a cluster to focus. Skills stay in the foreground.</p>
-        </header>
-
-        <div class="toolboard" id="toolboardBox">
-          <article class="toolnode cut reveal-up" data-node="backend" data-accent="coral" style="transition-delay: 0ms;">
-            <h3 class="toolnode__title"><span class="dot dot--coral"></span> Backend</h3>
-            <div class="chips">
-              <span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Django</span><span class="chip">Flask</span>
-              <span class="chip">REST-APIs</span><span class="chip">WebSockets</span>
-              <span class="chip">Redis</span><span class="chip">RabbitMQ</span>
-            </div>
-          </article>
-
-          <article class="toolnode cut reveal-up" data-node="genai" data-accent="blue" style="transition-delay: 100ms;">
-            <h3 class="toolnode__title"><span class="dot dot--blue"></span> GenAI / ML</h3>
-            <div class="chips">
-              <span class="chip">PyTorch</span><span class="chip">TensorFlow</span><span class="chip">Keras</span>
-              <span class="chip">Transformers</span><span class="chip">Hugging Face</span>
-              <span class="chip">LLMs</span><span class="chip">OpenCV</span><span class="chip">MediaPipe</span>
-            </div>
-          </article>
-
-          <article class="toolnode cut" data-node="core" data-accent="blue">
-            <h3 class="toolnode__title"><span class="dot dot--blue"></span> Core Practices</h3>
-            <div class="toolnode__tiles">
-              <div class="mini cut">
-                <div class="mini__t">Database design</div>
-                <div class="mini__s mono muted">schemas • indexes • query plans</div>
-              </div>
-              <div class="mini cut">
-                <div class="mini__t">Reliability</div>
-                <div class="mini__s mono muted">queues • retries • idempotency</div>
-              </div>
-              <div class="mini cut">
-                <div class="mini__t">Realtime</div>
-                <div class="mini__s mono muted">WebSockets • engagement</div>
-              </div>
-              <div class="mini cut">
-                <div class="mini__t">Automation</div>
-                <div class="mini__s mono muted">CRON • deployments • alerts</div>
-              </div>
-            </div>
-          </article>
-
-          <article class="toolnode cut reveal-up" data-node="data" data-accent="green" style="transition-delay: 200ms;">
-            <h3 class="toolnode__title"><span class="dot dot--green"></span> Data / Analytics</h3>
-            <div class="chips">
-              <span class="chip">Pandas</span><span class="chip">Power BI</span><span class="chip">Tableau</span>
-              <span class="chip">Excel</span><span class="chip">PySpark</span><span class="chip">ETL</span>
-            </div>
-          </article>
-
-          <article class="toolnode cut reveal-up" data-node="cloud" data-accent="green" style="transition-delay: 300ms;">
-            <h3 class="toolnode__title"><span class="dot dot--green"></span> Cloud / Tools</h3>
-            <div class="chips">
-              <span class="chip">AWS</span><span class="chip">Kafka</span><span class="chip">Docker</span><span class="chip">Git</span>
-              <span class="chip">TimescaleDB</span><span class="chip">dbt</span><span class="chip">Avro</span>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- EDUCATION -->
-    <section id="education" class="section" data-section>
-      <div class="container">
-        <header class="section__head">
-          <h2 class="section__title"><span class="material-symbols-outlined section-icon section-icon--blue">school</span> Education</h2>
-          <p class="section__sub">Two degrees — one direction.</p>
-        </header>
-
-        <div class="studies">
-          <article class="degree cut" data-accent="blue">
-            <div class="degree__kicker mono">M.S.</div>
-            <h3 class="degree__title">Data Science, Analytics &amp; Engineering</h3>
-            <div class="degree__meta">
-              <span>Arizona State University • Tempe, AZ</span>
-              <span class="pill mono">GPA 3.78</span>
-            </div>
-            <div class="degree__when mono muted">Graduating May 2026</div>
-          </article>
-
-          <article class="degree cut" data-accent="green">
-            <div class="degree__kicker mono">B.S.</div>
-            <h3 class="degree__title">Computer Science &amp; Engineering</h3>
-            <div class="degree__meta">
-              <span>DIT University • India</span>
-              <span class="pill mono">GPA 3.16</span>
-            </div>
-            <div class="degree__when mono muted">Aug 2018 — May 2022</div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- EXPERIENCE -->
-    <section id="experience" class="section" data-section>
-      <div class="container">
-        <header class="section__head">
-          <h2 class="section__title"><span class="material-symbols-outlined section-icon section-icon--yellow">work</span> Professional Experience</h2>
-          <p class="section__sub">Reliable backend + realtime systems + automation.</p>
-        </header>
-
-        <div class="exp-card cut" data-accent="coral">
-          <div class="exp-card__header">
-            <div class="exp-card__left">
-              <h3 class="exp-card__role">Senior Associate Consultant</h3>
-              <div class="exp-card__company">Oodles Technologies</div>
-            </div>
-            <span class="exp-card__date pill mono">May 2022 — Aug 2024</span>
-          </div>
-
-          <ul class="exp-card__bullets">
-            <li>Engineered secure Python/Django backend services + SQL schemas for a blockchain trading platform to facilitate seamless and secure feature integration.</li>
-            <li>Streamlined system performance by reducing database load by <b>30%</b> and improving API responsiveness via Redis + SQL optimizations.</li>
-            <li>Developed real-time group chat via WebSockets; increased user engagement metrics by <b>25%</b>.</li>
-            <li>Systematized Polygon smart-contract deployments and RabbitMQ queuing via CRON; <b>100%</b> delivery reliability.</li>
-            <li>Directed a team and mentored 2 junior devs to accelerate project delivery by <b>20%</b>. Earned 3 quarterly awards.</li>
-          </ul>
-
-          <div class="chips">
-            <span class="chip">Python</span>
-            <span class="chip">Django</span>
-            <span class="chip">SQL</span>
-            <span class="chip">WebSockets</span>
-            <span class="chip">RabbitMQ</span>
-            <span class="chip">Redis</span>
-            <span class="chip">AWS</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FEATURED PROJECT -->
-    <section id="projects" class="section" data-section>
-      <div class="container">
-        <header class="section__head reveal-up">
-          <h2 class="section__title"><span class="material-symbols-outlined section-icon section-icon--purple">rocket_launch</span> Featured Project</h2>
-        </header>
-
-        <div class="featured-project cut reveal-up" data-accent="green">
-          <div class="featured-project__image">
-            <img src="assets/img/4.webp" alt="Digital Assets Analytics Pipeline preview" loading="lazy" decoding="async" />
-          </div>
-          <div class="featured-project__info">
-            <h3 class="featured-project__title">Digital Assets Analytics Pipeline</h3>
-            <p class="featured-project__desc">Real-time pipeline: Kraken WebSocket → Kafka (Avro + schema registry) → PySpark Structured Streaming (OHLCV) → TimescaleDB/Postgres → dbt → Power BI (DirectQuery + auto refresh).</p>
-            <div class="chips">
-              <span class="chip">Kafka</span><span class="chip">PySpark</span><span class="chip">TimescaleDB</span>
-              <span class="chip">dbt</span><span class="chip">Power BI</span><span class="chip">Avro</span>
-            </div>
-            <a class="featured-project__link" href="https://github.com/AII-projects/DigitalAssetsAnalyticsPipeline" target="_blank" rel="noopener">
-              View Source <span class="material-symbols-outlined" style="font-size:16px;vertical-align:middle">open_in_new</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="featured-project__cta reveal-up">
-          <a class="btn btn--ghost" href="projects.html">
-            View All Projects <span class="material-symbols-outlined" style="font-size:18px;vertical-align:middle">arrow_forward</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="section" data-section>
-      <div class="container">
-        <header class="section__head">
-          <h2 class="section__title"><span class="material-symbols-outlined section-icon section-icon--blue">mail</span> Contact</h2>
-          <p class="section__sub">Icons only — hover to see what each one is.</p>
-        </header>
-
-        <div class="contact-icons" aria-label="Contact links">
-          <a class="icon-tile cut"
-             data-tip="Email • aktomar@asu.edu"
-             href="mailto:aktomar@asu.edu"
-             aria-label="Email">
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M4 7.5C4 6.67 4.67 6 5.5 6h13c.83 0 1.5.67 1.5 1.5v9c0 .83-.67 1.5-1.5 1.5h-13C4.67 18 4 17.33 4 16.5v-9Z"
-                    stroke="rgba(245,245,245,.90)" stroke-width="1.6" />
-              <path d="M5.5 7.2 12 12l6.5-4.8" stroke="rgba(245,245,245,.75)" stroke-width="1.6"
-                    stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </a>
-
-          <a class="icon-tile cut"
-             data-tip="GitHub • github.com/AakashKTo"
-             href="https://github.com/AakashKTo"
-             target="_blank" rel="noopener"
-             aria-label="GitHub">
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M7.5 8.5 5 12l2.5 3.5M16.5 8.5 19 12l-2.5 3.5"
-                    stroke="rgba(245,245,245,.90)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M10 18 14 6" stroke="rgba(245,245,245,.62)" stroke-width="1.8" stroke-linecap="round"/>
-            </svg>
-          </a>
-
-          <a class="icon-tile cut"
-             data-tip="LinkedIn • linkedin.com/in/aakashkt"
-             href="https://www.linkedin.com/in/aakashkt/"
-             target="_blank" rel="noopener"
-             aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M10.5 10.5v7.5M10.5 10.5c0-1.1.9-2 2-2h.8c1.1 0 2 .9 2 2v7.5"
-                    stroke="rgba(245,245,245,.90)" stroke-width="1.6" stroke-linecap="round"/>
-              <path d="M6.5 10.5V18" stroke="rgba(245,245,245,.90)" stroke-width="1.6" stroke-linecap="round"/>
-              <path d="M6.5 7.2h.01" stroke="rgba(245,245,245,.90)" stroke-width="2.4" stroke-linecap="round"/>
-              <path d="M19 6.5H5c-.55 0-1 .45-1 1v9c0 .55.45 1 1 1h14c.55 0 1-.45 1-1v-9c0-.55-.45-1-1-1Z"
-                    stroke="rgba(245,245,245,.20)" stroke-width="1.2"/>
-            </svg>
-          </a>
-        </div>
-      </div>
-    </section>
-  </main>
+<details><summary>Role details</summary><p>The engine compares taxis, public transit and ride-hailing by cost, travel time and reliability, adjusting for winter weather.</p></details></article>
+<article class="job"><small>May 2022 – Aug 2024</small>
+<h3>Senior Associate Consultant · Oodles Technologies</h3><p>I built and supported Django microservices for a trading platform, reducing database load by 30% with Redis and SQL tuning.</p>
+<ul class="tags"><li>Python</li><li>Django</li><li>SQL</li><li>Redis</li><li>WebSockets</li><li>RabbitMQ</li></ul>
+<details><summary>Role details</summary><p>I designed SQL schemas, handled on-call support and built real-time group chat with WebSockets. I added retries to scheduled tasks and used RabbitMQ for notifications. I mentored two junior engineers and helped the team deliver 20% faster.</p></details></article></div></section>
+<section class="section" data-section id="techstack"><div class="container"><h2 class="section__title">Technical skills</h2><article><h3>Software development</h3><ul class="tags"><li>Python</li><li>Django</li><li>Flask</li><li>REST APIs</li><li>Redis</li><li>RabbitMQ</li><li>WebSockets</li><li>SQL</li><li>Git</li><li>Docker</li></ul></article><article><h3>AI &amp; machine learning</h3><ul class="tags"><li>PyTorch</li><li>TensorFlow</li><li>Keras</li><li>Hugging Face</li><li>Transformers</li><li>LLMs</li><li>OpenCV</li><li>MediaPipe</li></ul></article><article><h3>Data engineering</h3><ul class="tags"><li>Kafka</li><li>Avro</li><li>PySpark</li><li>ETL</li><li>TimescaleDB</li><li>dbt</li><li>AWS</li></ul></article><article><h3>Data science &amp; analytics</h3><ul class="tags"><li>Pandas</li><li>XGBoost</li><li>Power BI</li><li>Tableau</li><li>Excel</li><li>Streamlit</li></ul></article><article><h3>Engineering practices</h3><ul class="tags"><li>Schema design</li><li>Query plans</li><li>Indexing</li><li>Retries</li><li>Idempotency</li><li>CRON</li><li>Monitoring</li></ul></article></div></section>
+<section class="section" data-section id="education"><div class="container"><h2 class="section__title">Education</h2><article><h3>M.S. in Data Science, Analytics &amp; Engineering</h3><p>Arizona State University · May 2026 · GPA 3.83</p></article><article><h3>B.Tech. in Computer Science</h3><p>DIT University · May 2022</p></article></div></section>
+<section class="section" data-section id="awards"><div class="container"><h2 class="section__title">Achievements</h2><p>I earned three consecutive quarterly awards at Oodles for contributions to core product milestones.</p></div></section>
+<section class="section" data-section id="notes"><div class="container"><h2 class="section__title">Engineering notes</h2><article><h3>How I handled late trades in PySpark</h3><p>A trade can reach the pipeline after its minute has ended. I used event-time windows in PySpark to group trades by when they occurred. Watermarks let the stream account for late arrivals while limiting how long it retains window state. The resulting one-minute candles feed TimescaleDB, where dbt models support a Power BI dashboard.</p></article></div></section>
+<section class="section" data-section id="contact"><div class="container"><h2 class="section__title">Contact</h2><p>I’m open to Python development, AI/ML, data science, analytics and data engineering roles.</p><div class="actions"><a class="btn" href="resume/resume.pdf">Resume</a><a class="btn" href="#projects">Projects</a><a class="btn" href="https://github.com/AakashKTo">GitHub</a><a class="btn" href="https://www.linkedin.com/in/aakashkt/">LinkedIn</a><a class="btn" href="mailto:aktomar@asu.edu">Email</a></div></div></section></main>
 
   <footer class="footer">
     <div class="container footer__grid">
       <div class="mono muted">© <span id="year"></span> Aakash Tomar</div>
     </div>
+  <a href="#main">Back to top ↑</a> <button class="utility" id="launcher" aria-haspopup="dialog">Shortcuts</button>
   </footer>
+  <dialog id="commands" aria-label="Navigation shortcuts"><button class="utility">Close</button><a class="" href="index.html">Home</a><a class="" href="projects.html">Projects</a><a class="" href="index.html#experience">Experience</a><a class="" href="index.html#notes">Engineering notes</a><a class="" href="resume/resume.pdf">Resume</a><a class="" href="mailto:aktomar@asu.edu">Email</a></dialog>
 
 
 
